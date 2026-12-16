@@ -16,7 +16,7 @@ class ServerSettings {
   );
   static const defaultCloudUrl = String.fromEnvironment(
     'CLOUD_URL',
-    defaultValue: 'http://YOUR-VM-IP:8000',
+    defaultValue: 'http://74.152.68.133:8000',
   );
 
   static const _localKey = 'localUrl';
