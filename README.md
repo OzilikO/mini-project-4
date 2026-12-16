@@ -8,8 +8,8 @@ server.
 | Repository | Role |
 |---|---|
 | [mini-project-4](https://github.com/OzilikO/mini-project-4) (this repo) | Flutter app for Android |
-| [backend-local](https://github.com/OzilikO/backend-local) | Backend server 1: Flask on the computer, runs the chatbot and Stable Diffusion |
-| [backend-cloud](https://github.com/OzilikO/backend-cloud) | Backend server 2: Django in Docker on an Azure VM, image resolution and grayscale, with CI/CD |
+| [mini-project-4-backend-local](https://github.com/OzilikO/mini-project-4-backend-local) | Backend server 1: Flask on the computer, runs the chatbot and Stable Diffusion |
+| [mini-project-4-backend-cloud](https://github.com/OzilikO/mini-project-4-backend-cloud) | Backend server 2: Django in Docker on an Azure VM, image resolution and grayscale, with CI/CD |
 
 ## How it works
 
@@ -55,7 +55,7 @@ android/app/src/main/AndroidManifest.xml   Internet + microphone permissions, pl
 
 ## Run
 
-1. Start Backend server 1 on the computer (see the `backend-local` README).
+1. Start Backend server 1 on the computer (see the `mini-project-4-backend-local` README).
    The phone and the computer must be on the same network.
 2. Connect the phone with USB debugging and run:
 
